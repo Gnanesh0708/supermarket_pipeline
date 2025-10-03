@@ -1,0 +1,28 @@
+Branch,City,month,product_line,monthly_sales,monthly_qty,product_rank,ytd_sales
+A,Yangon,2019-01,Home and lifestyle,10313.593499999999,175,1,32171.181
+A,Yangon,2019-01,Fashion accessories,6847.491,114,2,13248.763500000001
+A,Yangon,2019-01,Sports and travel,6509.9475,119,3,38681.1285
+A,Yangon,2019-02,Food and beverages,7054.2255,127,1,56111.758499999996
+A,Yangon,2019-02,Electronic accessories,5202.771,89,2,43883.8995
+A,Yangon,2019-02,Fashion accessories,5173.6335,79,3,49057.532999999996
+A,Yangon,2019-03,Sports and travel,8120.3745,139,1,106200.3705
+A,Yangon,2019-03,Home and lifestyle,7331.9715,128,2,98079.996
+A,Yangon,2019-03,Electronic accessories,6713.07,116,3,75254.319
+B,Mandalay,2019-01,Sports and travel,6768.0795,112,1,37176.0585
+B,Mandalay,2019-01,Electronic accessories,6699.777,119,2,6699.777
+B,Mandalay,2019-01,Food and beverages,6609.2775,102,3,19421.6505
+B,Mandalay,2019-02,Electronic accessories,6686.253,118,1,43862.311499999996
+B,Mandalay,2019-02,Fashion accessories,6137.1135,118,2,49999.425
+B,Mandalay,2019-02,Health and beauty,5856.4275,102,3,61410.667499999996
+B,Mandalay,2019-03,Home and lifestyle,8302.875,139,1,98507.367
+B,Mandalay,2019-03,Health and beauty,7724.346,127,2,90204.492
+B,Mandalay,2019-03,Sports and travel,7690.305,114,3,106197.67199999999
+C,Naypyitaw,2019-01,Sports and travel,8388.996,144,1,40434.681
+C,Naypyitaw,2019-01,Food and beverages,8315.0235,133,2,20430.290999999997
+C,Naypyitaw,2019-01,Fashion accessories,6385.029,119,3,12115.2675
+C,Naypyitaw,2019-02,Fashion accessories,7699.1145,98,1,53607.6765
+C,Naypyitaw,2019-02,Food and beverages,7391.3175,115,2,60998.994
+C,Naypyitaw,2019-02,Health and beauty,5830.3455,109,3,66829.3395
+C,Naypyitaw,2019-03,Food and beverages,8060.514,121,1,96670.959
+C,Naypyitaw,2019-03,Electronic accessories,7764.855,130,2,81134.5185
+C,Naypyitaw,2019-03,Fashion accessories,7475.9265,125,3,88610.44499999999
